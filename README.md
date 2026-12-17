@@ -1,2 +1,2 @@
 # payment
-payment.py
+payment
